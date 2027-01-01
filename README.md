@@ -1,5 +1,6 @@
 # 🛡️ ARGUS — Alert Response & Guardian Unified System
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Online-brightgreen?logo=googlechrome&logoColor=white)](https://3.25.134.199.nip.io/)
 [![ARGUS CI/CD](https://github.com/vamsimuddada/Argus/actions/workflows/ci.yml/badge.svg)](https://github.com/vamsimuddada/Argus/actions/workflows/ci.yml)
 [![Python 3.12](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue?logo=python)](https://www.python.org/)
 [![AWS Cloud](https://img.shields.io/badge/AWS-EC2%20%7C%20S3%20%7C%20IAM%20%7C%20CloudWatch-FF9900?logo=amazon-aws)](https://aws.amazon.com/)
@@ -13,14 +14,17 @@
 
 ---
 
-## 🌐 Live Production Deployment
+## 🌐 Live Demo & Production Deployment
+
+> **🚀 [Open Live Demo — ARGUS War Room Console](https://3.25.134.199.nip.io/)**  
+> Live on AWS EC2 behind Nginx + Let's Encrypt HTTPS, auto-syncing host and S3 telemetry every 10 seconds.
 
 | Service | Target URL | Protocol & Security |
 | :--- | :--- | :--- |
-| **War Room Console** | **[https://3.25.134.199.nip.io/](https://3.25.134.199.nip.io/)** | HTTPS (Let's Encrypt TLS v1.3) |
+| **Live Demo (Dashboard)** | **[https://3.25.134.199.nip.io/](https://3.25.134.199.nip.io/)** | HTTPS (Let's Encrypt TLS v1.3) |
 | **HTTP Fallback** | **[http://3.25.134.199/](http://3.25.134.199/)** | HTTP Reverse Proxy |
-| **API Health Probe** | `https://3.25.134.199.nip.io/health` | Automated Load Balancer Probe |
-| **Alerts Stream API** | `https://3.25.134.199.nip.io/alerts` | JSON Telemetry Stream |
+| **API Health Probe** | **[https://3.25.134.199.nip.io/health](https://3.25.134.199.nip.io/health)** | Automated Load Balancer Probe |
+| **Alerts Stream API** | **[https://3.25.134.199.nip.io/alerts](https://3.25.134.199.nip.io/alerts)** | JSON Telemetry Stream |
 
 ---
 
